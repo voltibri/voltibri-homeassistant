@@ -41,6 +41,9 @@ def clean_url(text: str) -> str | None:
     return text
 
 
+# an example address: Home Assistant wants no URLs in the translations
+EXAMPLE = {"example_url": "http://voltibri.local:7070"}
+
 class VoltibriConfigFlow(ConfigFlow, domain=DOMAIN):
     """Handles setup, reconfiguration and a new token."""
 
@@ -89,7 +92,10 @@ class VoltibriConfigFlow(ConfigFlow, domain=DOMAIN):
                 self._async_abort_entries_match({CONF_URL: data[CONF_URL]})
                 return self.async_create_entry(title="voltibri", data=data)
         return self.async_show_form(
-            step_id="user", data_schema=self._schema(data), errors=errors
+            step_id="user",
+            data_schema=self._schema(data),
+            errors=errors,
+            description_placeholders=EXAMPLE,
         )
 
     async def async_step_reconfigure(
@@ -104,7 +110,10 @@ class VoltibriConfigFlow(ConfigFlow, domain=DOMAIN):
             if not errors:
                 return self.async_update_reload_and_abort(entry, data=data)
         return self.async_show_form(
-            step_id="reconfigure", data_schema=self._schema(data), errors=errors
+            step_id="reconfigure",
+            data_schema=self._schema(data),
+            errors=errors,
+            description_placeholders=EXAMPLE,
         )
 
     async def async_step_reauth(

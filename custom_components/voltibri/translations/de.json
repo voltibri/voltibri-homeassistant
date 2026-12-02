@@ -9,7 +9,7 @@
           "interval": "Abfrage alle (Sekunden)"
         },
         "data_description": {
-          "url": "z. B. http://voltibri.local:7070",
+          "url": "z. B. {example_url}",
           "token": "In voltibri unter Konto als Administrator anlegen, „nur lesen“ genügt."
         }
       },
@@ -21,7 +21,7 @@
           "interval": "Abfrage alle (Sekunden)"
         },
         "data_description": {
-          "url": "z. B. http://voltibri.local:7070",
+          "url": "z. B. {example_url}",
           "token": "In voltibri unter Konto als Administrator anlegen, „nur lesen“ genügt."
         }
       },

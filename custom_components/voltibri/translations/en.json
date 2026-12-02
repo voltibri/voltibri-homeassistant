@@ -9,7 +9,7 @@
           "interval": "Poll every (seconds)"
         },
         "data_description": {
-          "url": "e.g. http://voltibri.local:7070",
+          "url": "e.g. {example_url}",
           "token": "Create it on the account page of voltibri as administrator; read only is enough."
         }
       },
@@ -21,7 +21,7 @@
           "interval": "Poll every (seconds)"
         },
         "data_description": {
-          "url": "e.g. http://voltibri.local:7070",
+          "url": "e.g. {example_url}",
           "token": "Create it on the account page of voltibri as administrator; read only is enough."
         }
       },
