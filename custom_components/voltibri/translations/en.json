@@ -1,0 +1,49 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect voltibri",
+        "data": {
+          "url": "Address",
+          "token": "Access token",
+          "interval": "Poll every (seconds)"
+        },
+        "data_description": {
+          "url": "e.g. http://voltibri.local:7070",
+          "token": "Create it on the account page of voltibri as administrator; read only is enough."
+        }
+      },
+      "reconfigure": {
+        "title": "Change voltibri",
+        "data": {
+          "url": "Address",
+          "token": "Access token",
+          "interval": "Poll every (seconds)"
+        },
+        "data_description": {
+          "url": "e.g. http://voltibri.local:7070",
+          "token": "Create it on the account page of voltibri as administrator; read only is enough."
+        }
+      },
+      "reauth_confirm": {
+        "title": "New access token",
+        "data": {
+          "token": "Access token"
+        },
+        "data_description": {
+          "token": "Create it on the account page of voltibri as administrator; read only is enough."
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "This is no valid address.",
+      "invalid_auth": "Invalid token, or its user is no administrator.",
+      "cannot_connect": "voltibri cannot be reached there (or is too old)."
+    },
+    "abort": {
+      "already_configured": "Already configured.",
+      "reconfigure_successful": "Saved.",
+      "reauth_successful": "Saved."
+    }
+  }
+}

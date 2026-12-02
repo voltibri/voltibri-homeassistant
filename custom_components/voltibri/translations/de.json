@@ -1,0 +1,49 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "voltibri verbinden",
+        "data": {
+          "url": "Adresse",
+          "token": "Zugangstoken",
+          "interval": "Abfrage alle (Sekunden)"
+        },
+        "data_description": {
+          "url": "z. B. http://voltibri.local:7070",
+          "token": "In voltibri unter Konto als Administrator anlegen, „nur lesen“ genügt."
+        }
+      },
+      "reconfigure": {
+        "title": "voltibri ändern",
+        "data": {
+          "url": "Adresse",
+          "token": "Zugangstoken",
+          "interval": "Abfrage alle (Sekunden)"
+        },
+        "data_description": {
+          "url": "z. B. http://voltibri.local:7070",
+          "token": "In voltibri unter Konto als Administrator anlegen, „nur lesen“ genügt."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Neues Zugangstoken",
+        "data": {
+          "token": "Zugangstoken"
+        },
+        "data_description": {
+          "token": "In voltibri unter Konto als Administrator anlegen, „nur lesen“ genügt."
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Das ist keine gültige Adresse.",
+      "invalid_auth": "Token ungültig, oder der Benutzer ist kein Administrator.",
+      "cannot_connect": "voltibri ist dort nicht erreichbar (oder zu alt)."
+    },
+    "abort": {
+      "already_configured": "Schon eingerichtet.",
+      "reconfigure_successful": "Gespeichert.",
+      "reauth_successful": "Gespeichert."
+    }
+  }
+}
